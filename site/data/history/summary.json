@@ -1,11 +1,11 @@
 {
-  "games_graded": 711,
-  "win_accuracy_pct": 70.5,
-  "avg_margin_error": 13.28,
-  "avg_total_error": 13.17,
-  "ats_games_graded": 110,
-  "ats_win_pct": 50.9,
-  "ou_games_graded": 109,
-  "ou_win_pct": 52.3,
-  "updated_at": "2026-11-28 16:26:47 UTC"
+  "games_graded": 760,
+  "win_accuracy_pct": 70.7,
+  "avg_margin_error": 13.23,
+  "avg_total_error": 13.13,
+  "ats_games_graded": 120,
+  "ats_win_pct": 52.5,
+  "ou_games_graded": 119,
+  "ou_win_pct": 53.8,
+  "updated_at": "2026-11-29 16:33:53 UTC"
 }
