@@ -78,7 +78,7 @@
   },
   {
     "team": "Indiana",
-    "composite_rating": 10.03,
+    "composite_rating": 10.01,
     "gen1": 21.19,
     "games_played": 11,
     "rank": 12
@@ -169,7 +169,7 @@
   },
   {
     "team": "Northwestern",
-    "composite_rating": 7.29,
+    "composite_rating": 7.3,
     "gen1": 15.67,
     "games_played": 11,
     "rank": 25
@@ -225,7 +225,7 @@
   },
   {
     "team": "South Carolina",
-    "composite_rating": 5.38,
+    "composite_rating": 5.44,
     "gen1": 15.35,
     "games_played": 11,
     "rank": 33
@@ -246,64 +246,64 @@
   },
   {
     "team": "Duke",
-    "composite_rating": 4.95,
+    "composite_rating": 5.1,
     "gen1": 11.78,
     "games_played": 11,
     "rank": 36
+  },
+  {
+    "team": "Washington",
+    "composite_rating": 4.58,
+    "gen1": 11.66,
+    "games_played": 11,
+    "rank": 37
   },
   {
     "team": "New Mexico",
     "composite_rating": 4.57,
     "gen1": 5.88,
     "games_played": 11,
-    "rank": 37
+    "rank": 38
   },
   {
-    "team": "Washington",
-    "composite_rating": 4.57,
-    "gen1": 11.66,
+    "team": "Georgia Southern",
+    "composite_rating": 4.14,
+    "gen1": 3.63,
     "games_played": 11,
-    "rank": 38
+    "rank": 39
   },
   {
     "team": "Oregon State",
     "composite_rating": 3.98,
     "gen1": 6.74,
     "games_played": 11,
-    "rank": 39
+    "rank": 40
   },
   {
     "team": "Kansas",
     "composite_rating": 3.9,
     "gen1": 10.17,
     "games_played": 11,
-    "rank": 40
+    "rank": 41
   },
   {
     "team": "Texas A&M",
     "composite_rating": 3.89,
     "gen1": 14.78,
     "games_played": 11,
-    "rank": 41
+    "rank": 42
   },
   {
     "team": "James Madison",
     "composite_rating": 3.73,
     "gen1": 3.53,
     "games_played": 11,
-    "rank": 42
-  },
-  {
-    "team": "North Carolina",
-    "composite_rating": 3.5,
-    "gen1": 10.32,
-    "games_played": 11,
     "rank": 43
   },
   {
-    "team": "Georgia Southern",
-    "composite_rating": 3.29,
-    "gen1": 3.63,
+    "team": "North Carolina",
+    "composite_rating": 3.57,
+    "gen1": 10.32,
     "games_played": 11,
     "rank": 44
   },
@@ -477,7 +477,7 @@
   },
   {
     "team": "Cincinnati",
-    "composite_rating": -0.08,
+    "composite_rating": -0.06,
     "gen1": 1.45,
     "games_played": 11,
     "rank": 69
@@ -505,22 +505,22 @@
   },
   {
     "team": "Michigan State",
-    "composite_rating": -0.47,
+    "composite_rating": -0.33,
     "gen1": 1.72,
     "games_played": 12,
     "rank": 73
   },
   {
-    "team": "UConn",
-    "composite_rating": -0.58,
-    "gen1": -4.2,
+    "team": "Purdue",
+    "composite_rating": -0.54,
+    "gen1": 2.66,
     "games_played": 11,
     "rank": 74
   },
   {
-    "team": "Purdue",
-    "composite_rating": -0.59,
-    "gen1": 2.66,
+    "team": "UConn",
+    "composite_rating": -0.58,
+    "gen1": -4.2,
     "games_played": 11,
     "rank": 75
   },
@@ -568,7 +568,7 @@
   },
   {
     "team": "Utah State",
-    "composite_rating": -1.46,
+    "composite_rating": -1.49,
     "gen1": -2.48,
     "games_played": 11,
     "rank": 82
@@ -659,7 +659,7 @@
   },
   {
     "team": "Nevada",
-    "composite_rating": -4.01,
+    "composite_rating": -4.04,
     "gen1": -10.27,
     "games_played": 11,
     "rank": 95
@@ -777,17 +777,17 @@
     "rank": 111
   },
   {
+    "team": "Hawai'i",
+    "composite_rating": -6.1,
+    "gen1": -15.97,
+    "games_played": 12,
+    "rank": 112
+  },
+  {
     "team": "Temple",
     "composite_rating": -6.1,
     "gen1": -14.77,
     "games_played": 11,
-    "rank": 112
-  },
-  {
-    "team": "Hawai'i",
-    "composite_rating": -6.15,
-    "gen1": -15.97,
-    "games_played": 12,
     "rank": 113
   },
   {
@@ -827,7 +827,7 @@
   },
   {
     "team": "Massachusetts",
-    "composite_rating": -8.07,
+    "composite_rating": -8.01,
     "gen1": -20.35,
     "games_played": 10,
     "rank": 119
@@ -883,7 +883,7 @@
   },
   {
     "team": "Bowling Green",
-    "composite_rating": -9.62,
+    "composite_rating": -9.56,
     "gen1": -22.56,
     "games_played": 11,
     "rank": 127
