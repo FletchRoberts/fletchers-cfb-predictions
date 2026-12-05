@@ -16,9 +16,9 @@
       "favorite": "Liberty",
       "vegas_spread": null,
       "vegas_total": null,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "graded": false,
+      "actual_home_score": 17,
+      "actual_away_score": 20,
+      "graded": true,
       "ats_correct": null,
       "ou_correct": null
     },
@@ -34,11 +34,11 @@
       "favorite": "Boise State",
       "vegas_spread": 15.5,
       "vegas_total": 57.5,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "graded": false,
-      "ats_correct": null,
-      "ou_correct": null
+      "actual_home_score": 28,
+      "actual_away_score": 17,
+      "graded": true,
+      "ats_correct": true,
+      "ou_correct": true
     },
     {
       "game_id": 401858318,
