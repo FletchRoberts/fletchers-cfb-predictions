@@ -52,11 +52,11 @@
       "favorite": "Miami",
       "vegas_spread": 2.5,
       "vegas_total": 57.5,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "graded": false,
-      "ats_correct": null,
-      "ou_correct": null
+      "actual_home_score": 31,
+      "actual_away_score": 34,
+      "graded": true,
+      "ats_correct": false,
+      "ou_correct": true
     }
   ]
 }
