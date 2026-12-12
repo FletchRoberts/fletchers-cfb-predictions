@@ -16,11 +16,11 @@
       "favorite": "Army",
       "vegas_spread": 1.5,
       "vegas_total": 40.5,
-      "actual_home_score": null,
-      "actual_away_score": null,
-      "graded": false,
-      "ats_correct": null,
-      "ou_correct": null
+      "actual_home_score": 27,
+      "actual_away_score": 24,
+      "graded": true,
+      "ats_correct": true,
+      "ou_correct": true
     }
   ]
 }
